@@ -17,6 +17,8 @@ Version 1.1.7 has no settings to configure. Both packs must be active at the sam
 
 For a first check, place an upright shulker and label its top with a common, asymmetric item such as Redstone Dust. This makes the clicked face and player-facing rotation easy to see.
 
+![A close view of item labels applied to the tops of colorful shulker boxes](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/label-grid-close.jpg)
+
 ## Controls
 
 | Action | Control |
@@ -25,6 +27,8 @@ For a first check, place an upright shulker and label its top with a common, asy
 | Remove and recover a label | Select an empty slot, sneak, and interact with the shulker or visible label |
 | Open the shulker normally | Interact without sneaking |
 | Move a labeled shulker | Mine it normally, pick up that shulker item, and place it again |
+
+![A storage room using labels on shulker boxes placed in walls and floors](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/storage-room-labels.jpg)
 
 ## Console and server notes
 

@@ -12,6 +12,8 @@
 
 Labels appear only on shulkers placed in the world. The add-on does not change portable shulker icons in inventories, chests, or the hotbar. Unsupported items from other add-ons use the paper icon. Enchantment glint and durability-state artwork are not reproduced on the flat display, although that item data is preserved.
 
+![A wide view of labels placed on several shulker-box side faces](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/side-labels-wide.jpg)
+
 ## Troubleshooting
 
 ### A label was applied but is invisible

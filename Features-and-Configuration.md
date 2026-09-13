@@ -10,7 +10,15 @@ Hold any item, sneak, and interact with a placed normal or dyed shulker box. One
 
 Top and downward-facing labels use the player's nearest compass direction at placement so the item has a consistent viewing orientation. The label remains on its selected block face while the lid opens.
 
-![Wall-mounted and ceiling-mounted shulkers with labels on their visible faces](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/wall-and-ceiling-labels.jpg)
+![Floor, wall, and ceiling-mounted shulkers with labels on their visible faces](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/wall-floor-ceiling-labels.jpg)
+
+_Floor, wall, and ceiling placements all accept a label on the visible shulker lid and on the four side faces._
+
+![A showcase of shulker boxes with labels on top, side, and downward-facing surfaces](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/multi-face-showcase.jpg)
+
+![Item labels on the downward-facing lids of ceiling-mounted shulker boxes](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/ceiling-labels.jpg)
+
+![A close angled view of item labels placed on shulker side faces](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/side-labels-close.jpg)
 
 ## Replace or remove a label
 
@@ -33,6 +41,8 @@ Once an item is on the ground, normal Minecraft pickup, despawn, fire, explosion
 ## Item-icon catalogue
 
 The add-on maps vanilla item identifiers to their Mojang texture paths. Unsupported items from other add-ons use the paper fallback. The icon surface does not reproduce enchantment glint or durability-state artwork, but the stored and returned item retains that data.
+
+![An overhead collection of shulker boxes showing many different vanilla item icons](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/label-grid-overhead.jpg)
 
 ## Settings and defaults
 

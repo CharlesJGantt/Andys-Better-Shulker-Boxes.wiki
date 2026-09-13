@@ -8,6 +8,10 @@
 
 Andy's Better Shulker Boxes adds removable item-icon labels to the exact face you click on a placed shulker box. Labels survive chunk unloads and stay attached when the shulker is mined, carried, and placed again. The exact label item remains protected, including names, lore, enchantments, durability damage, and other stored data.
 
+![A wide outdoor grid of colorful shulker boxes marked with item labels](https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/images/label-grid-wide.jpg)
+
+_Use color for broad categories and item labels for the exact contents._
+
 ## Quick start
 
 1. [Download the current `.mcaddon`](https://github.com/CharlesJGantt/Andys-Better-Shulker-Boxes/blob/main/Andys_Better_Shulker_Boxes_1.1.7.mcaddon).
