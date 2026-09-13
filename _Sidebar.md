@@ -1,13 +1,14 @@
-## Andy's Better Shulker Boxes
+# Andy's Better Shulker Boxes
 
 - [Home](Home)
-- [Installation](Installation)
-- [Usage Guide](Usage-Guide)
-- [Compatibility and Limitations](Compatibility-and-Limitations)
-- [Troubleshooting](Troubleshooting)
+- [Getting Started](Getting-Started)
+- [Features and Configuration](Features-and-Configuration)
+- [Admin and Operator Guide](Admin-and-Operator-Guide)
+- [Compatibility and Troubleshooting](Compatibility-and-Troubleshooting)
 - [License and Creator Permissions](License-and-Creator-Permissions)
 
 ---
 
-[Main Repository](../)
-[AndyTheMakerMC.xyz](https://AndyTheMakerMC.xyz)
+[Main Repository](https://github.com/CharlesJGantt/Andys-Better-Shulker-Boxes)
+
+[AndyTheMakerMC.xyz](https://andythemakermc.xyz/)

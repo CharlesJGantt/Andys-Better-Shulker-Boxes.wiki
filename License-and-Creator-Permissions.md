@@ -1,33 +1,24 @@
 # License and Creator Permissions
 
-## Player, Server, and Realm Permission
+## End-user permission
 
-Players may use an official, unmodified release of Andy's Better Shulker Boxes in personal worlds, multiplayer worlds, Realms, and servers. Normal delivery of the official, unmodified add-on to players joining an authorized world, Realm, or server is permitted.
+You may download the official, unmodified release of Andy's Better Shulker Boxes from its official CurseForge or authorized GitHub project page and install, activate, and use it in personal single-player worlds, multiplayer worlds, Realms, and compatible Bedrock servers.
 
-## Content Creator Permission
+Minecraft's normal automatic delivery of the official, unmodified add-on to players joining a world, Realm, or server where it is active is permitted. Offering the add-on file separately or distributing it as part of a world download, modpack, bundle, mirror, archive, or server download is not permitted.
 
-Content creators may use, review, and showcase an official, unmodified release in worlds, multiplayer worlds, Realms, servers, videos, livestreams, screenshots, tutorials, reviews, showcases, articles, guides, social posts, and other original gameplay content, including monetized content.
+## Content-creator permission
 
-Credit to **AndyTheMakerMC** and a link to the official project page are appreciated whenever practical.
+Content creators may use an official, unmodified release in original gameplay videos, livestreams, screenshots, tutorials, reviews, showcases, articles, guides, social posts, and other original content, including monetized content.
 
-## Prohibited Uses
+Credit to **AndyTheMakerMC** and a link to the official CurseForge project page are appreciated whenever practical. This permission covers normal gameplay and commentary; it does not grant permission to redistribute, modify, extract, or republish the add-on or its assets.
 
-The permissions above do not allow anyone to:
-
-- Redistribute, reupload, rehost, or mirror the add-on
-- Offer the add-on file as a separate download
-- Resell, sublicense, bundle, or repackage the add-on
-- Modify and publish the add-on
-- Translate or adapt the project files for redistribution
-- Decompile, disassemble, reverse engineer, or extract project content
-- Reuse the code, textures, models, branding, documentation, or artwork in another project
-- Create or publish derivative works without prior written permission
-
-## All Rights Reserved
+## License — All Rights Reserved
 
 **All Rights Reserved. Copyright © 2026 Andy / AndyTheMakerMC.**
 
-Except for the limited player, server, Realm, and content-creator permissions above, no part of the add-on, documentation, branding, textures, models, or promotional artwork may be redistributed, modified and published, reverse engineered, extracted, reused, or incorporated into another project without prior written permission from the copyright holder.
+You may not redistribute, reupload, rehost, mirror, resell, sublicense, bundle, repackage, modify and publish, translate, adapt, decompile, disassemble, reverse engineer, extract, or reuse the add-on, its source code, scripts, documentation, branding, textures, models, pack icons, or promotional artwork without prior written permission from the copyright holder.
+
+You may not create derivative works or incorporate any portion of the project into another add-on, Behavior Pack, Resource Pack, application, product, modpack, download, or project without prior written permission. The permissions above are limited permissions; they do not transfer ownership or grant redistribution rights.
 
 The promotional artwork is original AI-assisted concept artwork directed for this project. It is not an in-game screenshot.
 

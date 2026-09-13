@@ -1,32 +1,33 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Better-Shulker-Boxes/main/Andys-Better-Shulker-Boxes-Hero-16x9-FINAL.png" alt="Andy's Better Shulker Boxes" width="100%">
+</p>
+
 # Andy's Better Shulker Boxes Wiki
 
-Welcome to the official documentation for **Andy's Better Shulker Boxes**, a Minecraft Bedrock add-on that places removable vanilla item-icon labels on shulker boxes for faster storage organization.
+**Current release:** 1.1.7
 
-## Quick Start
+Andy's Better Shulker Boxes adds removable item-icon labels to the exact face you click on a placed shulker box. Labels survive chunk unloads and stay attached when the shulker is mined, carried, and placed again. The exact label item remains protected, including names, lore, enchantments, durability damage, and other stored data.
 
-1. Download the `.mcaddon` from the [main repository](../).
-2. Open it with Minecraft Bedrock.
-3. Activate **Andy's Better Shulker Boxes BP** and confirm the linked Resource Pack is active.
-4. Place a shulker box upright.
-5. Hold an item, sneak, and interact with the shulker to apply its icon as the label.
-6. Sneak-interact with an empty hand to remove the label and recover the item.
+## Quick start
 
-## Documentation
+1. [Download the current `.mcaddon`](https://github.com/CharlesJGantt/Andys-Better-Shulker-Boxes/blob/main/Andys_Better_Shulker_Boxes_1.1.7.mcaddon).
+2. Import it into Minecraft Bedrock 1.21.120 or newer.
+3. Activate the Behavior Pack and confirm the linked Resource Pack is active.
+4. Place a shulker, hold a label item, then sneak and interact with the desired face.
+5. Sneak-interact with an empty hand to remove the label and recover its exact item.
 
-- [Installation](Installation)
-- [Usage Guide](Usage-Guide)
-- [Compatibility and Limitations](Compatibility-and-Limitations)
-- [Troubleshooting](Troubleshooting)
+## In this wiki
+
+- [Getting Started](Getting-Started)
+- [Features and Configuration](Features-and-Configuration)
+- [Admin and Operator Guide](Admin-and-Operator-Guide)
+- [Compatibility and Troubleshooting](Compatibility-and-Troubleshooting)
 - [License and Creator Permissions](License-and-Creator-Permissions)
 
-## Current Placement Limitation
+## Reporting a problem
 
-Version 1.0.12 displays labels only on the shulker box surface facing upward in the game world. Upright shulkers work as intended. Labels do not yet rotate onto the actual lid face of wall-mounted or ceiling-mounted shulkers.
+Include the add-on version, exact Minecraft version and platform, graphics mode, active pack order, item used, shulker orientation, clicked face, reproduction steps, screenshots, and the first relevant `shulkerlabels` Content Log entry.
 
-Reliable oriented-lid placement is planned for a future update.
+## Support AndyTheMakerMC
 
-## Support
-
-When reporting a problem, include the item name, add-on version, Minecraft version, device, world type, reproduction steps, and a screenshot or Content Log message when available.
-
-Visit [AndyTheMakerMC.xyz](https://AndyTheMakerMC.xyz) for more add-ons, guides, videos, and Minecraft content.
+All of Andy's Minecraft Bedrock add-ons are free to download and use. Visit [AndyTheMakerMC.xyz](https://andythemakermc.xyz/) to explore more projects. If this add-on helps your world, you can support continued development through [Buy Me a Coffee](https://www.buymeacoffee.com/AndyTheMakerMC), [Stripe](https://buy.stripe.com/4gM4gz0qu0xwgxw0IfcMM00), [Ko-fi](https://ko-fi.com/andythemaker), [Patreon](https://www.patreon.com/cw/AndyTheMakerMC), or [GitHub Sponsors](https://github.com/sponsors/CharlesJGantt).
